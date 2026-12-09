@@ -1,0 +1,9 @@
+# Archivos locales de macOS
+.DS_Store
+.AppleDouble
+._*
+
+# Archivos temporales
+~$*
+*.tmp
+*.swp
