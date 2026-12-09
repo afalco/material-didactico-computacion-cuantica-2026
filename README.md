@@ -2,7 +2,7 @@
 
 Colección de materiales docentes, trabajos académicos y artículos científicos de 2026.
 
-El repositorio contiene **siete documentos PDF**: un TFM, un TFG, tres artículos y dos manuales. Además, incluye enlaces a **cinco prepublicaciones en arXiv**.
+El repositorio contiene **nueve documentos PDF**: dos TFM, un TFG, cuatro artículos y dos manuales. Además, incluye enlaces a **cinco prepublicaciones en arXiv**.
 
 ## Manuales
 
@@ -12,6 +12,7 @@ El repositorio contiene **siete documentos PDF**: un TFM, un TFG, tres artículo
 ## Trabajos académicos
 
 - [TFM: Simulation of Regev’s Quantum Algorithm and Lattice Theory in Post-Quantum Cryptography](docs/trabajos/TFM_Alejandro_Duque.pdf).
+- [TFM de Álvaro Piqueras: Quantum Risk Analysis and Transition to Post-Quantum Cryptography in Digital Certification Infrastructures](docs/trabajos/TFM_Piqueras_Alvaro.pdf).
 - [TFG de Eduardo Ramos Campos: implementación y evaluación del algoritmo de Grover–Rudolph](docs/trabajos/TFG_Eduardo_GINF.pdf).
 
 ## Artículos científicos
@@ -21,6 +22,8 @@ El repositorio contiene **siete documentos PDF**: un TFM, un TFG, tres artículo
 2. Mena-Durán, M. L., y Falcó Montesinos, A. (2026). Inference as the defining criterion of AI: rethinking the EU AI Act. *Law, Innovation and Technology*. Publicación online: 22 de julio de 2026. [DOI: 10.1080/17579961.2026.2705130](https://doi.org/10.1080/17579961.2026.2705130). [PDF](docs/papers/Inference%20as%20the%20defining%20criterion%20of%20AI%20%20rethinking%20the%20EU%20AI%20Act.pdf).
 
 3. Acevedo, A., y Falcó, A. (2026). Finite-time and resolution-dependent equilibration for continuous-spectrum quantum systems. *J. Math. Phys.*, **67**, 083505. [DOI: 10.1063/5.0333547](https://doi.org/10.1063/5.0333547). [PDF](docs/papers/quantum_equilibration_v08.pdf).
+
+4. Falcó, A., Falcó-Pomares, D., y Matthies, H. G. (2026). A rigorous and self-contained proof of the Grover-Rudolph state preparation algorithm. *AIMS Mathematics*, **11**(6), 16366–16394. [DOI: 10.3934/math.2026672](https://doi.org/10.3934/math.2026672). [PDF](docs/papers/10.3934_math.2026672.pdf).
 
 Referencias elaboradas a partir de los PDF incluidos y los DOI facilitados.
 
@@ -37,8 +40,8 @@ Referencias adicionales con acceso al resumen y al PDF en arXiv.
 ## Organización
 
 - `docs/manuales/`: los dos manuales docentes.
-- `docs/trabajos/`: el trabajo de fin de máster y el trabajo de fin de grado.
-- `docs/papers/`: los tres artículos científicos.
+- `docs/trabajos/`: los dos trabajos de fin de máster y el trabajo de fin de grado.
+- `docs/papers/`: los cuatro artículos científicos.
 
 Los PDF conservan sus nombres y contenido originales. La descripción del TFG de Eduardo Ramos Campos en este índice es temática.
 
