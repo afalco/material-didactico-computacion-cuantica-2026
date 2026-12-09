@@ -2,7 +2,7 @@
 
 Colección de materiales docentes, trabajos académicos y artículos científicos de 2026.
 
-El repositorio contiene **siete documentos PDF**: un TFM, un TFG, tres artículos y dos manuales. Además, incluye enlaces a **cinco prepublicaciones en arXiv**.
+El repositorio contiene **siete documentos PDF**: dos TFM, tres artículos y dos manuales. Además, incluye enlaces a **cinco prepublicaciones en arXiv**.
 
 ## Manuales
 
@@ -12,7 +12,7 @@ El repositorio contiene **siete documentos PDF**: un TFM, un TFG, tres artículo
 ## Trabajos académicos
 
 - [TFM: Simulation of Regev’s Quantum Algorithm and Lattice Theory in Post-Quantum Cryptography](docs/trabajos/TFM_Alejandro_Duque.pdf).
-- [TFG de Eduardo: implementación y evaluación del algoritmo de Grover–Rudolph](docs/trabajos/TFG_Eduardo_GINF.pdf).
+- [TFM de Eduardo Ramos Campos: implementación y evaluación del algoritmo de Grover–Rudolph](docs/trabajos/TFG_Eduardo_GINF.pdf).
 
 ## Artículos científicos
 
@@ -33,10 +33,10 @@ Referencias adicionales con acceso al resumen y al PDF en arXiv.
 ## Organización
 
 - `docs/manuales/`: los dos manuales docentes.
-- `docs/trabajos/`: el trabajo de fin de máster y el trabajo de fin de grado.
+- `docs/trabajos/`: los dos trabajos de fin de máster.
 - `docs/papers/`: los tres artículos científicos.
 
-Los PDF conservan sus nombres y contenido originales. La descripción del TFG en este índice es temática.
+Los PDF conservan sus nombres y contenido originales. La descripción del TFM de Eduardo Ramos Campos en este índice es temática.
 
 ## Autoría y condiciones de uso
 
