@@ -16,9 +16,13 @@ El repositorio contiene **siete documentos PDF**: un TFM, un TFG, tres artículo
 
 ## Artículos científicos
 
-- [Geometric complexity of quantum channels via unitary dilations](docs/papers/Acevedo_2026_J._Phys._A%253A_Math._Theor._59_205303.pdf).
-- [Inference as the defining criterion of AI: rethinking the EU AI Act](docs/papers/Inference%20as%20the%20defining%20criterion%20of%20AI%20%20rethinking%20the%20EU%20AI%20Act.pdf).
-- [Finite-time and resolution-dependent equilibration for continuous-spectrum quantum systems](docs/papers/quantum_equilibration_v08.pdf).
+1. Acevedo, A., y Falcó, A. (2026). Geometric complexity of quantum channels via unitary dilations. *Journal of Physics A: Mathematical and Theoretical*, **59**, 205303. [DOI: 10.1088/1751-8121/ae6add](https://doi.org/10.1088/1751-8121/ae6add). [PDF](docs/papers/Acevedo_2026_J._Phys._A%253A_Math._Theor._59_205303.pdf).
+
+2. Mena-Durán, M. L., y Falcó Montesinos, A. (2026). Inference as the defining criterion of AI: rethinking the EU AI Act. *Law, Innovation and Technology*. Publicación online: 22 de julio de 2026. [DOI: 10.1080/17579961.2026.2705130](https://doi.org/10.1080/17579961.2026.2705130). [PDF](docs/papers/Inference%20as%20the%20defining%20criterion%20of%20AI%20%20rethinking%20the%20EU%20AI%20Act.pdf).
+
+3. Acevedo, A., y Falcó, A. (2026). *Finite-time and resolution-dependent equilibration for continuous-spectrum quantum systems*. Manuscrito fechado el 16 de marzo de 2026. [PDF](docs/papers/quantum_equilibration_v08.pdf).
+
+Referencias elaboradas a partir de los PDF incluidos. En el manuscrito sobre equilibración no consta una revista ni un DOI.
 
 ## Prepublicaciones en arXiv
 
