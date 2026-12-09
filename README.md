@@ -2,7 +2,7 @@
 
 Colección de materiales docentes, trabajos académicos y artículos científicos de 2026.
 
-El repositorio contiene **siete documentos PDF**: un TFM, un TFG, tres artículos y dos manuales.
+El repositorio contiene **siete documentos PDF**: un TFM, un TFG, tres artículos y dos manuales. Además, incluye enlaces a **cinco prepublicaciones en arXiv**.
 
 ## Manuales
 
@@ -19,6 +19,16 @@ El repositorio contiene **siete documentos PDF**: un TFM, un TFG, tres artículo
 - [Geometric complexity of quantum channels via unitary dilations](docs/papers/Acevedo_2026_J._Phys._A%253A_Math._Theor._59_205303.pdf).
 - [Inference as the defining criterion of AI: rethinking the EU AI Act](docs/papers/Inference%20as%20the%20defining%20criterion%20of%20AI%20%20rethinking%20the%20EU%20AI%20Act.pdf).
 - [Finite-time and resolution-dependent equilibration for continuous-spectrum quantum systems](docs/papers/quantum_equilibration_v08.pdf).
+
+## Prepublicaciones en arXiv
+
+Referencias adicionales con acceso al resumen y al PDF en arXiv.
+
+- **Experimental characterisation of compilation-dependent Grover--Rudolph probability distribution loading on a three-qubit NMR processor** — [arXiv:2611.34433](https://arxiv.org/abs/2611.34433) · [PDF](https://arxiv.org/pdf/2611.34433).
+- **Arnold--Nielsen Geometry for Complexity-Deformed Noncommutative Transport** — [arXiv:2607.20388](https://arxiv.org/abs/2607.20388) · [PDF](https://arxiv.org/pdf/2607.20388).
+- **On the encoding complexity of quantum numerical integration: an angle-structure characterization** — [arXiv:2604.24289](https://arxiv.org/abs/2604.24289) · [PDF](https://arxiv.org/pdf/2604.24289).
+- **Density-Matrix Spectral Embeddings for Categorical Data: Operator Structure and Stability** — [arXiv:2603.01975](https://arxiv.org/abs/2603.01975) · [PDF](https://arxiv.org/pdf/2603.01975).
+- **Elementary Quantum Gates from Lie Group Embeddings in U(2n): Spectral Geometry and Intrinsic Factorization Lengths** — [arXiv:2601.17936](https://arxiv.org/abs/2601.17936) · [PDF](https://arxiv.org/pdf/2601.17936).
 
 ## Organización
 
