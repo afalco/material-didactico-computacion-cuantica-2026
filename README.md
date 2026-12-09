@@ -1,5 +1,9 @@
 # Material didáctico en computación cuántica (2026)
 
+<p>
+  <img src="assets/generalitat-conselleria.png" width="400" alt="Generalitat Valenciana — Conselleria de Innovación, Industria, Comercio y Turismo">
+</p>
+
 Colección de materiales docentes, trabajos académicos y artículos científicos de 2026.
 
 El repositorio contiene **nueve documentos PDF**: dos TFM, un TFG, cuatro artículos y dos manuales. Además, incluye enlaces a **cinco prepublicaciones en arXiv** y **siete repositorios asociados al proyecto**.
